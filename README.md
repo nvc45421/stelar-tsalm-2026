@@ -1,5 +1,5 @@
 # stelar-tsalm-2026
-
+Official implementation of [Balanced Latent Semantics and Signal Fidelity for EEG representation learning](https://openreview.net/forum?id=ofwQZjoI4c) at 1st ICLR Workshop on Time Series in the Age of Large Models
 ## Table of Contents
 
 - [Installation](#installation)
